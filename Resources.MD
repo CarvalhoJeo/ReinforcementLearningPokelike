@@ -1,0 +1,3 @@
+- [DQN Learning tutorial](https://www.reinforcementlearningpath.com/deep-q-learning-explained-a-step-by-step-guide-to-build-train-and-visualize-your-first-dqn-agent-with-pytorch-gymnasium-and-stable-baselines3)
+- [Gymnasium](https://gymnasium.farama.org/)
+- [Deepmind ML learning](https://developers.google.com/machine-learning/crash-course/neural-networks)
